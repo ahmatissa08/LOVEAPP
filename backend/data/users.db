@@ -1,0 +1,4 @@
+{"$$indexCreated":{"fieldName":"email","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"email","unique":true}}
+{"email":"issasougui08@gmail.com","password":"$2a$10$7x/2ajc0uupeA.Ga27.X7OqE2cfYBMRtjUTS/YSHpPllxKsYr4dTm","name":"AHMAT","avatar":null,"createdAt":1777944776608,"_id":"W295OtUFuzcXjSW1"}
+{"email":"samha@gmail.com","password":"$2a$10$RNI/p5BICBsuknqPajTSMOUH9qtdoj6.ij/hy7YAVCFFj/iA7PeTC","name":"samha","avatar":null,"createdAt":1777944813373,"_id":"H6RL2vAu0u635AAF"}

@@ -1,0 +1,5 @@
+{"$$indexCreated":{"fieldName":"createdAt","unique":false,"sparse":false}}
+{"$$indexCreated":{"fieldName":"createdAt"}}
+{"senderId":"J8c5Ttzt201oOLVs","senderName":"AHMAT","text":",,","type":"text","imageUrl":null,"replyTo":null,"reactions":{},"readBy":[],"createdAt":1777944699871,"_id":"6gzZmzJKtp1DlTjw"}
+{"senderId":"H6RL2vAu0u635AAF","senderName":"samha","text":"VV","type":"text","imageUrl":null,"replyTo":null,"reactions":{},"readBy":[],"createdAt":1777944821375,"_id":"PvtDJPnN526HcWnz"}
+{"senderId":"W295OtUFuzcXjSW1","senderName":"AHMAT","text":"DD","type":"text","imageUrl":null,"replyTo":null,"reactions":{},"readBy":[],"createdAt":1777944838794,"_id":"UGZ56bFS89QlOZnL"}

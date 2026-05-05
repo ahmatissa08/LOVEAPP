@@ -1,0 +1,6 @@
+{"$$indexCreated":{"fieldName":"userId","unique":true,"sparse":false}}
+{"$$indexCreated":{"fieldName":"userId","unique":true}}
+{"userId":"W295OtUFuzcXjSW1","lat":33.57630900582169,"lng":-7.642310639362348,"accuracy":108,"userName":"AHMAT","updatedAt":1777944989728,"_id":"K6q3VhqW6Wlzhhza"}
+{"userId":"W295OtUFuzcXjSW1","lat":33.57630900582169,"lng":-7.642310639362348,"accuracy":108,"userName":"AHMAT","updatedAt":1777944989730,"_id":"K6q3VhqW6Wlzhhza"}
+{"userId":"W295OtUFuzcXjSW1","lat":33.57630900582169,"lng":-7.642310639362348,"accuracy":108,"userName":"AHMAT","updatedAt":1777944989757,"_id":"K6q3VhqW6Wlzhhza"}
+{"userId":"W295OtUFuzcXjSW1","lat":33.57630900582169,"lng":-7.642310639362348,"accuracy":108,"userName":"AHMAT","updatedAt":1777944989759,"_id":"K6q3VhqW6Wlzhhza"}
